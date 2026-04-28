@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css" />
+        <title> love letter for HIM </title>
+        <meta name="viewport" content="width=device-width", initial-scale="1.0">
+        <title>Document</title>
+    </head>
+
+    <body>
+        <!--Envelop Screen-->
+        <div id="envelope-container">
+            <img src="envelope.png" alt="envelope" id="envelope" />
+            <p>Letter for You ❤️</p>
+        </div>
+
+        <!-- Letter screen-->
+         <div id="letter-container">
+            <div class="letter-window">
+                <h1 id="letter-title">DO I LOVE YOU ?</h1>
+
+                <img src="cat_heart.gif" class="cat"  id="letter-cat" />
+            
+
+                <div class="buttons" id="letter-buttons">
+                    <img src="yes.png" class="btn yes-btn" alt="yes" />
+                    
+                    <div class="no-wrapper">
+                        <img src="no.png" class="btn no-btn" alt="no" />
+                    </div>
+                     
+                </div>
+
+                <p id="final-text" class="final-text" style="display: none;">
+                    <strong> Love Of My Life :</strong> Yes I love you so much my baby , dont dare press NO!
+                </p>
+
+        
+            </div>
+         </div>
+
+        <script src="script.js"></script>
+        <script>
+          document.addEventListener("DOMContentLoaded", function () {
+         const yesBtn = document.querySelector(".yes-btn");
+         const finalText = document.getElementById("final-text");
+
+         yesBtn.addEventListener("click", function () {
+   
+   
+            finalText.style.display = "block";
+ 
+          });
+
+         });
+        </script>
+    </body>
+</html>
